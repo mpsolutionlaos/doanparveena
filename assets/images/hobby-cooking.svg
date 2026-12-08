@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" aria-hidden="true">
+  <!-- Hình minh họa: nấu ăn -->
+  <rect width="400" height="250" fill="#FFF7ED"/>
+  <rect y="200" width="400" height="50" fill="#FFEDD5"/>
+  <g fill="none" stroke="#FDBA74" stroke-width="6" stroke-linecap="round">
+    <path d="M150 74c-10-12 10-20 0-34M180 70c-10-12 10-20 0-34M210 74c-10-12 10-20 0-34"/>
+  </g>
+  <rect x="96" y="108" width="168" height="18" rx="9" fill="#1D4ED8"/>
+  <path d="M108 126h144v44a32 32 0 0 1-32 32h-80a32 32 0 0 1-32-32z" fill="#2563EB"/>
+  <rect x="70" y="138" width="38" height="14" rx="7" fill="#1D4ED8"/>
+  <rect x="252" y="138" width="38" height="14" rx="7" fill="#1D4ED8"/>
+  <rect x="168" y="94" width="24" height="14" rx="6" fill="#1D4ED8"/>
+  <path d="M276 172h76a38 38 0 0 1-76 0z" fill="#FFFFFF" stroke="#FED7AA" stroke-width="4"/>
+  <circle cx="300" cy="166" r="9" fill="#F97316"/>
+  <circle cx="320" cy="162" r="9" fill="#22C55E"/>
+  <circle cx="338" cy="167" r="8" fill="#FACC15"/>
+  <path d="M330 70l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#F97316"/>
+</svg>

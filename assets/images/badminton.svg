@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" aria-hidden="true">
+  <!-- Hình minh họa: cầu lông -->
+  <rect width="480" height="360" fill="#EFF6FF"/>
+  <circle cx="240" cy="180" r="140" fill="#DBEAFE"/>
+  <!-- Lưới -->
+  <rect x="40" y="276" width="400" height="6" rx="3" fill="#94A3B8"/>
+  <g stroke="#CBD5E1" stroke-width="2">
+    <path d="M40 296h400M40 312h400M80 282v44M140 282v44M200 282v44M260 282v44M320 282v44M380 282v44"/>
+  </g>
+  <!-- Vợt -->
+  <g transform="rotate(-35 200 170)">
+    <ellipse cx="200" cy="120" rx="58" ry="76" fill="#FFFFFF" stroke="#2563EB" stroke-width="10"/>
+    <g stroke="#BFDBFE" stroke-width="2">
+      <path d="M170 56v128M185 48v144M200 46v148M215 48v144M230 56v128"/>
+      <path d="M146 90h108M143 110h114M143 130h114M146 150h108M154 170h92"/>
+    </g>
+    <rect x="194" y="196" width="12" height="44" fill="#1D4ED8"/>
+    <rect x="190" y="238" width="20" height="62" rx="8" fill="#7C3AED"/>
+  </g>
+  <!-- Quả cầu -->
+  <g transform="rotate(25 350 120)">
+    <path d="M324 60h52l-14 58h-24z" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="3"/>
+    <path d="M337 60l7 58M350 60v58M363 60l-7 58" stroke="#DDD6FE" stroke-width="2"/>
+    <rect x="336" y="116" width="28" height="8" rx="3" fill="#A78BFA"/>
+    <path d="M336 124h28a14 14 0 0 1-28 0z" fill="#7C3AED"/>
+  </g>
+  <path d="M110 70l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#7C3AED"/>
+</svg>

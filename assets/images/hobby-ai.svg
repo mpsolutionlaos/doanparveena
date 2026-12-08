@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" aria-hidden="true">
+  <!-- Hình minh họa: trí tuệ nhân tạo -->
+  <rect width="400" height="250" fill="#EEF2FF"/>
+  <g stroke="#A5B4FC" stroke-width="3" stroke-dasharray="6 6">
+    <path d="M78 64 150 100M322 64l-72 36M78 190l72-36M322 190l-72-36"/>
+  </g>
+  <g stroke="#93C5FD" stroke-width="6" stroke-linecap="round">
+    <path d="M176 66v-10M200 66v-10M224 66v-10M176 194v-10M200 194v-10M224 194v-10"/>
+    <path d="M140 101h-10M140 125h-10M140 149h-10M270 101h-10M270 125h-10M270 149h-10"/>
+  </g>
+  <rect x="140" y="66" width="120" height="118" rx="22" fill="#2563EB"/>
+  <rect x="164" y="90" width="72" height="70" rx="12" fill="#FFFFFF"/>
+  <text x="200" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="30" font-weight="800" fill="#2563EB">AI</text>
+  <circle cx="72" cy="60" r="16" fill="#7C3AED"/>
+  <circle cx="328" cy="60" r="16" fill="#A78BFA"/>
+  <circle cx="72" cy="194" r="16" fill="#A78BFA"/>
+  <circle cx="328" cy="194" r="16" fill="#7C3AED"/>
+  <path d="M352 112l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#7C3AED"/>
+  <path d="M42 120l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#2563EB"/>
+</svg>

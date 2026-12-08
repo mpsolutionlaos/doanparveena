@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giới thiệu | PHILAKHAM PARVEENA</title>
+  <meta name="description" content="Website cá nhân của PHILAKHAM PARVEENA – sinh viên lớp CNTT3.K24, ngành Công nghệ thông tin, Đại học Hải Phòng.">
+  <!-- Đánh dấu trình duyệt có JavaScript để bật menu thu gọn, bộ lọc... -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <!-- ===== HEADER (giống nhau ở 5 trang, chỉ đổi aria-current) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="PP. – Về trang Giới thiệu">PP<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Mở menu">
+        <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Giới thiệu</a></li>
+          <li><a class="nav-link" href="truong-thpt.html">Trường THPT</a></li>
+          <li><a class="nav-link" href="so-thich.html">Sở thích</a></li>
+          <li><a class="nav-link" href="the-thao.html">Thể thao</a></li>
+          <li><a class="nav-link" href="hoc-tap.html">Học tập &amp; mục tiêu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="split">
+          <div>
+            <p class="hello">Xin chào, mình là</p>
+            <h1 class="hero-name" id="hero-title"><span>PHILAKHAM</span> <span class="highlight">PARVEENA</span></h1>
+            <p class="hero-role"><span class="nowrap">Sinh viên Công nghệ thông tin</span> <span class="dot" aria-hidden="true">·</span> <span class="nowrap">Đại học Hải Phòng</span></p>
+            <p class="lead">Xin chào! Mình là PHILAKHAM PARVEENA, sinh viên lớp CNTT3.K24, ngành Công nghệ thông tin tại Đại học Hải Phòng. Mình đến từ Viêng Chăn, Lào. Mình yêu thích khám phá công nghệ, đặc biệt là trí tuệ nhân tạo, và mong muốn trở thành lập trình viên chuyên nghiệp trong tương lai.</p>
+            <div class="btn-group">
+              <a class="btn btn-primary" href="#ve-minh">
+                Khám phá về mình
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+              </a>
+              <a class="btn btn-secondary" href="hoc-tap.html">
+                Mục tiêu học tập
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="photo-frame">
+              <!-- CẦN BỔ SUNG: thay bằng ảnh thật, ví dụ assets/images/avatar.jpg (tỉ lệ 4:5) và sửa alt thành "Ảnh đại diện của PHILAKHAM PARVEENA" -->
+              <img src="assets/images/PHILAKHAM_PARVEENA.png" width="400" height="500" alt="Khung ảnh giữ chỗ – ảnh đại diện sẽ được bổ sung">
+            </div>
+            <div class="hero-tags">
+              <span class="chip">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+                Quan tâm đến AI
+              </span>
+              <span class="chip is-accent">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+                Yêu thích lập trình
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dải thông tin ngắn -->
+        <ul class="info-strip" aria-label="Thông tin nhanh">
+          <li class="info-item">
+            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></span>
+            <span><span class="label">Lớp</span><span class="value">CNTT3.K24</span></span>
+          </li>
+          <li class="info-item">
+            <span class="icon-badge is-accent"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+            <span><span class="label">Ngành</span><span class="value">Công nghệ thông tin</span></span>
+          </li>
+          <li class="info-item">
+            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <span><span class="label">Quê quán</span><span class="value">Viêng Chăn, Lào</span></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== MỘT CHÚT VỀ MÌNH ===== -->
+    <section class="section section-white" id="ve-minh" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="prose">
+          <p class="eyebrow">Giới thiệu</p>
+          <h2 id="about-title">Một chút về mình</h2>
+          <p>Mình là sinh viên ngành Công nghệ thông tin tại Đại học Hải Phòng. Từ Viêng Chăn sang Việt Nam học tập, mình có cơ hội làm quen với môi trường mới, bạn bè mới và nhiều điều mới để học hỏi mỗi ngày.</p>
+          <p>Mình quan tâm đến cách công nghệ thay đổi cuộc sống, đặc biệt là trí tuệ nhân tạo (AI). Mình muốn hiểu AI hoạt động như thế nào, có thể giúp gì cho việc học tập và lập trình, từ đó từng bước rèn luyện kỹ năng để có thể tự xây dựng những sản phẩm hữu ích.</p>
+          <p>Website này là đồ án học phần của mình – nơi mình chia sẻ về bản thân, ngôi trường cũ, những sở thích và mục tiêu trên con đường học tập.</p>
+        </div>
+
+        <div class="card fact-card">
+          <h3 class="fact-card-title">Thông tin sinh viên</h3>
+          <dl class="fact-list">
+            <div class="fact-row"><dt>Họ và tên</dt><dd>PHILAKHAM PARVEENA</dd></div>
+            <div class="fact-row"><dt>Mã sinh viên</dt><dd>233148201500</dd></div>
+            <div class="fact-row"><dt>Lớp</dt><dd>CNTT3.K24</dd></div>
+            <div class="fact-row"><dt>Ngành học</dt><dd>Công nghệ thông tin</dd></div>
+            <div class="fact-row"><dt>Trường hiện tại</dt><dd>Đại học Hải Phòng</dd></div>
+            <div class="fact-row"><dt>Quê quán</dt><dd>Viêng Chăn, Lào</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KHÁM PHÁ ===== -->
+    <section class="section" aria-labelledby="explore-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Các trang</p>
+          <h2 id="explore-title">Khám phá thế giới của mình</h2>
+          <p class="lead">Mỗi trang kể một phần câu chuyện: nơi mình từng học, những điều mình yêu thích và con đường mình đang hướng tới.</p>
+        </div>
+
+        <ul class="explore-grid">
+          <li>
+            <a class="card link-card" href="truong-thpt.html">
+              <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/><circle cx="12" cy="11" r="1.5"/></svg></span>
+              <h3>Trường THPT</h3>
+              <p>Ngôi trường THPT Phonmee, nơi mình học trước khi lên đại học.</p>
+              <span class="more">Xem trang <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </li>
+          <li>
+            <a class="card link-card" href="so-thich.html">
+              <span class="icon-badge is-accent"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-9.2-9.3C1.6 7.4 3.8 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.2 0 5.4 2.9 4.2 6.2C19.5 15.4 12 20 12 20z"/></svg></span>
+              <h3>Sở thích</h3>
+              <p>AI, nấu ăn, xem phim và đi du lịch – những điều giúp mình cân bằng.</p>
+              <span class="more">Xem trang <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </li>
+          <li>
+            <a class="card link-card" href="the-thao.html">
+              <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+              <h3>Thể thao</h3>
+              <p>Cầu lông – môn thể thao mình yêu thích để vận động và thư giãn.</p>
+              <span class="more">Xem trang <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </li>
+          <li>
+            <a class="card link-card" href="hoc-tap.html">
+              <span class="icon-badge is-accent"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg></span>
+              <h3>Học tập &amp; mục tiêu</h3>
+              <p>Việc học ngành Công nghệ thông tin và lộ trình mình đặt ra.</p>
+              <span class="more">Xem trang <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== MỤC TIÊU NGHỀ NGHIỆP ===== -->
+    <section class="section pt-0" aria-labelledby="goal-title">
+      <div class="container">
+        <div class="goal-panel">
+          <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+          <div>
+            <h2 id="goal-title">Mục tiêu của mình</h2>
+            <p class="goal-text">Học tốt, phát triển kỹ năng lập trình và ứng dụng AI, đồng thời phấn đấu trở thành lập trình viên chuyên nghiệp.</p>
+          </div>
+          <a class="btn btn-primary" href="hoc-tap.html">
+            Xem lộ trình học tập
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (giống nhau ở 5 trang) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="PP. – Về trang Giới thiệu">PP<span>.</span></a>
+        <p class="footer-name">PHILAKHAM PARVEENA</p>
+        <p class="footer-meta">Lớp CNTT3.K24</p>
+        <p class="footer-meta">Đồ án học phần — Website cá nhân</p>
+      </div>
+      <nav aria-label="Liên kết chân trang">
+        <ul class="footer-links">
+          <li><a href="index.html">Giới thiệu</a></li>
+          <li><a href="truong-thpt.html">Trường THPT</a></li>
+          <li><a href="so-thich.html">Sở thích</a></li>
+          <li><a href="the-thao.html">Thể thao</a></li>
+          <li><a href="hoc-tap.html">Học tập &amp; mục tiêu</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">© 2026 PHILAKHAM PARVEENA · Đồ án học phần — Website cá nhân</div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Lên đầu trang">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+</body>
+</html>

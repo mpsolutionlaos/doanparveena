@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" aria-hidden="true">
+  <!-- Hình minh họa: học tập và lập trình -->
+  <rect width="480" height="360" fill="#EFF6FF"/>
+  <circle cx="380" cy="80" r="56" fill="#EDE9FE"/>
+  <!-- Laptop -->
+  <rect x="100" y="90" width="250" height="160" rx="14" fill="#0F172A"/>
+  <rect x="114" y="104" width="222" height="132" rx="6" fill="#1E293B"/>
+  <g stroke-width="7" stroke-linecap="round">
+    <path d="M134 128h40" stroke="#A78BFA"/>
+    <path d="M186 128h70" stroke="#93C5FD"/>
+    <path d="M152 150h60" stroke="#60A5FA"/>
+    <path d="M224 150h50" stroke="#C4B5FD"/>
+    <path d="M152 172h90" stroke="#93C5FD"/>
+    <path d="M134 194h30" stroke="#A78BFA"/>
+    <path d="M134 216h110" stroke="#475569"/>
+  </g>
+  <path d="M70 250h310l-18 24H88z" fill="#CBD5E1"/>
+  <!-- Sách -->
+  <rect x="330" y="232" width="100" height="18" rx="4" fill="#2563EB"/>
+  <rect x="340" y="214" width="84" height="18" rx="4" fill="#7C3AED"/>
+  <rect x="334" y="196" width="92" height="18" rx="4" fill="#93C5FD"/>
+  <!-- Bóng đèn ý tưởng -->
+  <circle cx="380" cy="80" r="24" fill="#FDE68A"/>
+  <rect x="370" y="102" width="20" height="14" rx="4" fill="#94A3B8"/>
+  <path d="M380 40v-14M346 52l-10-10M414 52l10-10" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60 110l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#2563EB"/>
+  <path d="M420 290l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#7C3AED"/>
+</svg>

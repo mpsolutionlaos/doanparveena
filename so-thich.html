@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sở thích | PHILAKHAM PARVEENA</title>
+  <meta name="description" content="Những sở thích của PHILAKHAM PARVEENA: tìm hiểu trí tuệ nhân tạo, nấu ăn, xem phim và đi du lịch.">
+  <!-- Đánh dấu trình duyệt có JavaScript để bật menu thu gọn, bộ lọc... -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <!-- ===== HEADER (giống nhau ở 5 trang, chỉ đổi aria-current) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="PP. – Về trang Giới thiệu">PP<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Mở menu">
+        <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Giới thiệu</a></li>
+          <li><a class="nav-link" href="truong-thpt.html">Trường THPT</a></li>
+          <li><a class="nav-link" href="so-thich.html" aria-current="page">Sở thích</a></li>
+          <li><a class="nav-link" href="the-thao.html">Thể thao</a></li>
+          <li><a class="nav-link" href="hoc-tap.html">Học tập &amp; mục tiêu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== MỞ ĐẦU ===== -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <div class="section-head center mb-0">
+          <p class="eyebrow">Sở thích</p>
+          <h1 id="page-title">Những điều mình yêu thích</h1>
+          <p class="lead">Ngoài giờ học, mình dành thời gian cho những điều khiến mình tò mò và vui vẻ: từ công nghệ, căn bếp nhỏ, những bộ phim cho tới các chuyến đi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DANH SÁCH SỞ THÍCH + BỘ LỌC ===== -->
+    <section class="section pt-0" aria-labelledby="hobby-list-title">
+      <div class="container">
+        <h2 class="sr-only" id="hobby-list-title">Danh sách sở thích</h2>
+
+        <!-- Bộ lọc: chỉ hiển thị khi trình duyệt bật JavaScript (xem main.js) -->
+        <div class="filter-bar" role="group" aria-label="Lọc sở thích theo nhóm">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tất cả
+          </button>
+          <button class="filter-btn" type="button" data-filter="cong-nghe" aria-pressed="false">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Công nghệ
+          </button>
+          <button class="filter-btn" type="button" data-filter="doi-song" aria-pressed="false">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Đời sống
+          </button>
+          <button class="filter-btn" type="button" data-filter="giai-tri" aria-pressed="false">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Giải trí
+          </button>
+          <button class="filter-btn" type="button" data-filter="kham-pha" aria-pressed="false">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Khám phá
+          </button>
+        </div>
+        <p class="filter-status" id="filter-status" aria-live="polite">Đang hiển thị 4 sở thích thuộc tất cả các nhóm.</p>
+
+        <ul class="hobby-grid">
+          <li data-category="cong-nghe">
+            <article class="card hobby-card">
+              <img src="assets/images/hobby-ai.svg" width="400" height="250" alt="">
+              <div class="hobby-body">
+                <span class="tag">Công nghệ</span>
+                <h3>Tìm hiểu về trí tuệ nhân tạo (AI)</h3>
+                <p>Mình thích tìm hiểu cách trí tuệ nhân tạo hoạt động và cách AI có thể hỗ trợ con người trong học tập, công việc và cuộc sống. Đây cũng là lĩnh vực mình muốn theo đuổi lâu dài cùng với lập trình.</p>
+              </div>
+            </article>
+          </li>
+          <li data-category="doi-song">
+            <article class="card hobby-card">
+              <img src="assets/images/hobby-cooking.svg" width="400" height="250" alt="">
+              <div class="hobby-body">
+                <span class="tag tag-life">Đời sống</span>
+                <h3>Nấu ăn</h3>
+                <p>Nấu ăn giúp mình thư giãn sau những giờ học. Mình thích tự tay chuẩn bị bữa ăn, học thêm cách chế biến những món mới và chia sẻ niềm vui ấy với mọi người xung quanh.</p>
+              </div>
+            </article>
+          </li>
+          <li data-category="giai-tri">
+            <article class="card hobby-card">
+              <img src="assets/images/hobby-movie.svg" width="400" height="250" loading="lazy" alt="">
+              <div class="hobby-body">
+                <span class="tag tag-fun">Giải trí</span>
+                <h3>Xem phim</h3>
+                <p>Xem phim là cách mình nghỉ ngơi và nạp lại năng lượng. Mỗi bộ phim mang đến một câu chuyện và một góc nhìn mới về cuộc sống, con người.</p>
+              </div>
+            </article>
+          </li>
+          <li data-category="kham-pha">
+            <article class="card hobby-card">
+              <img src="assets/images/hobby-travel.svg" width="400" height="250" loading="lazy" alt="">
+              <div class="hobby-body">
+                <span class="tag tag-explore">Khám phá</span>
+                <h3>Đi du lịch</h3>
+                <p>Mình thích đi du lịch để khám phá những vùng đất mới, tìm hiểu văn hóa, ẩm thực và con người ở mỗi nơi. Mỗi chuyến đi giúp mình mở rộng tầm nhìn và hiểu thêm về thế giới.</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== TRÍCH DẪN ===== -->
+    <section class="section section-white quote-band" aria-label="Điều mình rút ra">
+      <div class="container">
+        <p class="eyebrow">Cân bằng</p>
+        <blockquote>Sở thích giúp mình cân bằng giữa việc học và cuộc sống, đồng thời luôn giữ được sự tò mò.</blockquote>
+        <div class="btn-group">
+          <a class="btn btn-secondary" href="the-thao.html">
+            Môn thể thao mình yêu thích
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRANG TIẾP THEO ===== -->
+    <section class="section" aria-label="Trang tiếp theo">
+      <div class="container">
+        <a class="card next-link" href="the-thao.html">
+          <span><small>Trang tiếp theo</small><strong>Môn thể thao yêu thích: Cầu lông</strong></span>
+          <span class="arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (giống nhau ở 5 trang) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="PP. – Về trang Giới thiệu">PP<span>.</span></a>
+        <p class="footer-name">PHILAKHAM PARVEENA</p>
+        <p class="footer-meta">Lớp CNTT3.K24</p>
+        <p class="footer-meta">Đồ án học phần — Website cá nhân</p>
+      </div>
+      <nav aria-label="Liên kết chân trang">
+        <ul class="footer-links">
+          <li><a href="index.html">Giới thiệu</a></li>
+          <li><a href="truong-thpt.html">Trường THPT</a></li>
+          <li><a href="so-thich.html">Sở thích</a></li>
+          <li><a href="the-thao.html">Thể thao</a></li>
+          <li><a href="hoc-tap.html">Học tập &amp; mục tiêu</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">© 2026 PHILAKHAM PARVEENA · Đồ án học phần — Website cá nhân</div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Lên đầu trang">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+</body>
+</html>

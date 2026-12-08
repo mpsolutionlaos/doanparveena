@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" aria-hidden="true">
+  <!-- Hình minh họa: đi du lịch -->
+  <rect width="400" height="250" fill="#ECFEFF"/>
+  <path d="M60 60l70-20 70 20 70-20v150l-70 20-70-20-70 20z" fill="#FFFFFF" stroke="#A5F3FC" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M130 40v150M200 60v150" stroke="#CFFAFE" stroke-width="4"/>
+  <path d="M84 166c26-6 30-40 60-44s40 30 66-4 30-38 34-46" fill="none" stroke="#2563EB" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>
+  <path d="M244 46c-14 0-24 10-24 23 0 18 24 39 24 39s24-21 24-39c0-13-10-23-24-23z" fill="#7C3AED"/>
+  <circle cx="244" cy="69" r="8" fill="#FFFFFF"/>
+  <rect x="300" y="112" width="64" height="86" rx="12" fill="#2563EB"/>
+  <path d="M318 112v-12a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v12" fill="none" stroke="#1D4ED8" stroke-width="6"/>
+  <path d="M316 136h32M316 156h32M316 176h32" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M320 40l40 12-12 4 10 14-6 2-14-12-10 6-2-6 8-6z" fill="#06B6D4"/>
+</svg>

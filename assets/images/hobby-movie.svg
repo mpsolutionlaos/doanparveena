@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" aria-hidden="true">
+  <!-- Hình minh họa: xem phim -->
+  <rect width="400" height="250" fill="#F5F3FF"/>
+  <rect x="70" y="40" width="200" height="128" rx="16" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="4"/>
+  <circle cx="170" cy="104" r="30" fill="#7C3AED"/>
+  <path d="M162 90v28l22-14z" fill="#FFFFFF"/>
+  <rect x="160" y="168" width="20" height="24" fill="#C4B5FD"/>
+  <rect x="124" y="192" width="92" height="12" rx="6" fill="#A78BFA"/>
+  <g>
+    <circle cx="300" cy="118" r="13" fill="#FDE68A"/>
+    <circle cx="320" cy="110" r="14" fill="#FEF3C7"/>
+    <circle cx="340" cy="120" r="13" fill="#FDE68A"/>
+    <circle cx="312" cy="126" r="12" fill="#FEF9C3"/>
+    <path d="M286 128h68l-10 82h-48z" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="3"/>
+    <path d="M303 128l4 82M320 128v82M337 128l-4 82" stroke="#2563EB" stroke-width="7"/>
+  </g>
+  <path d="M352 52l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#2563EB"/>
+</svg>
